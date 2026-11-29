@@ -189,3 +189,8 @@ Chronological archive of all past daily security scans.
 | 2026-11-28 | `donnemartin/system-design-primer` | 379531 | `SECURE` |
 | 2026-11-28 | `vinta/awesome-python` | 337614 | `SECURE` |
 | 2026-11-28 | `practical-tutorials/project-based-learning` | 290620 | `SECURE` |
+| 2026-11-29 | `public-apis/public-apis` | 501973 | `SECURE` |
+| 2026-11-29 | `EbookFoundation/free-programming-books` | 402432 | `SECURE` |
+| 2026-11-29 | `donnemartin/system-design-primer` | 379651 | `SECURE` |
+| 2026-11-29 | `vinta/awesome-python` | 337802 | `SECURE` |
+| 2026-11-29 | `practical-tutorials/project-based-learning` | 290657 | `SECURE` |
